@@ -7,7 +7,7 @@ I’m building **Gogh XR**, a work-in-progress browser experience for Meta Quest
 I used **Claude Code and Codex** heavily during development, and I generated the music with **Suno AI**.
 
 - [Try Gogh XR](https://gogh-xr.pardev.net/). Open it in Quest Browser and select **Enter VR**. You can also explore on desktop with a keyboard and mouse.
-- [Watch the Quest 3 walkthrough](https://youtu.be/vWfmvlowiRQ)
+- [Watch the Quest 3 walkthrough](https://youtu.be/qBdw0WxM9bk)
 - [Browse the source on GitHub](https://github.com/paulrobello/gogh-xr)
 
 If you try it on a headset, I’d love to hear how the scale and movement feel, and what you’d want to see in the café.
